@@ -41,3 +41,13 @@
 - **Реалтайм и контракты:** WebSocket с авто-переподключением и защитой от гонки версий, общие схемы валидации (Zod) в монорепозитории.
 - **База и безопасность:** оптимизация SQL (индексы, устранение N+1), BFF-эндпоинты, Row Level Security (RLS) в PostgreSQL/Supabase.
 - **Качество и DX:** unit/e2e тесты (`Vitest`, `Playwright`), Docker Compose для локальной разработки и CI/CD-пайплайны.
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeredaVitaliy/SeredaVitaliy/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SeredaVitaliy/SeredaVitaliy/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SeredaVitaliy/SeredaVitaliy/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
